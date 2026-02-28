@@ -1,7 +1,6 @@
 [project]
 name = "base64"
-version = "0.1.0"
-description = "Add your description here"
-readme = "README.md"
+version = "0.1.1"
+description = "Base64 encoding/decoder"
 requires-python = ">=3.12"
 dependencies = []
